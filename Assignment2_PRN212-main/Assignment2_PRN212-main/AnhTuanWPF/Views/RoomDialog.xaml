@@ -1,0 +1,40 @@
+<Window x:Class="AnhTuanWPF.Views.RoomDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Phòng" Height="420" Width="520" WindowStartupLocation="CenterOwner">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <StackPanel>
+            <TextBlock Text="Số phòng"/>
+            <TextBox Text="{Binding RoomNumber, UpdateSourceTrigger=PropertyChanged}" Width="180"/>
+
+            <TextBlock Text="Loại phòng" Margin="0,10,0,0"/>
+            <ComboBox x:Name="CboTypes" Width="220" DisplayMemberPath="RoomTypeName" SelectedValuePath="RoomTypeID" SelectedValue="{Binding RoomTypeID}"/>
+
+            <TextBlock Text="Sức chứa" Margin="0,10,0,0"/>
+            <TextBox Text="{Binding RoomMaxCapacity}" Width="100"/>
+
+            <TextBlock Text="Giá/ngày" Margin="0,10,0,0"/>
+            <TextBox Text="{Binding RoomPricePerDay}" Width="120"/>
+
+            <TextBlock Text="Trạng thái (1=Active,0=Inactive)" Margin="0,10,0,0"/>
+            <TextBox Text="{Binding RoomStatus}" Width="100"/>
+
+            <TextBlock Text="Mô tả" Margin="0,10,0,0"/>
+            <TextBox Text="{Binding RoomDetailDescription}" Width="420" Height="80" TextWrapping="Wrap" AcceptsReturn="True"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="6" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,16,0,0">
+            <Button Content="Lưu" Width="80" Margin="0,0,8,0" Click="OnSave"/>
+            <Button Content="Hủy" Width="80" Click="OnCancel"/>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,40 @@
+<UserControl x:Class="AnhTuanWPF.Views.CustomersView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d">
+    <DockPanel Margin="10">
+        <StackPanel Orientation="Horizontal" DockPanel.Dock="Top" Margin="0,0,0,8">
+            <TextBlock Text="Tìm:" VerticalAlignment="Center" Margin="0,0,6,0"/>
+            <TextBox Width="260" x:Name="SearchBox" Margin="0,0,8,0"
+                     Text="{Binding Keyword, UpdateSourceTrigger=PropertyChanged}"/>
+            <Button Content="Tìm" Width="70" Margin="0,0,8,0" Command="{Binding SearchCommand}"/>
+            <Button Content="Thêm" Width="80" Margin="0,0,8,0" Command="{Binding AddCommand}"/>
+            <Button Content="Tải" Width="80" Command="{Binding LoadCommand}"/>
+        </StackPanel>
+        <DataGrid ItemsSource="{Binding Items}" AutoGenerateColumns="False" IsReadOnly="True" SelectedItem="{Binding SelectedItem, Mode=TwoWay}">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding CustomerID}" Width="60"/>
+                <DataGridTextColumn Header="Họ tên" Binding="{Binding CustomerFullName}" Width="*"/>
+                <DataGridTextColumn Header="Email" Binding="{Binding EmailAddress}" Width="2*"/>
+                <DataGridTextColumn Header="Điện thoại" Binding="{Binding Telephone}" Width="*"/>
+                <DataGridTextColumn Header="Trạng thái" Binding="{Binding CustomerStatus}" Width="80"/>
+                <DataGridTemplateColumn Header="Hành động" Width="180">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal">
+                                <Button Content="Sửa" Width="70" Margin="0,0,8,0"
+                                        Command="{Binding DataContext.EditCommand, RelativeSource={RelativeSource AncestorType=DataGrid}}"
+                                        CommandParameter="{Binding}"/>
+                                <Button Content="Xóa" Width="70"
+                                        Command="{Binding DataContext.DeleteCommand, RelativeSource={RelativeSource AncestorType=DataGrid}}"
+                                        CommandParameter="{Binding}"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+    </DockPanel>
+</UserControl>

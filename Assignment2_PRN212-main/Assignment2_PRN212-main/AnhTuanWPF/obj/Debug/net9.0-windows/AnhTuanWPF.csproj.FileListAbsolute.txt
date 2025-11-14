@@ -1,0 +1,355 @@
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\appsettings.json
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\AnhTuanWPF.exe
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\AnhTuanWPF.deps.json
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\AnhTuanWPF.runtimeconfig.json
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\AnhTuanWPF.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\AnhTuanWPF.pdb
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\CommunityToolkit.Mvvm.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Binder.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.CommandLine.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Json.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Diagnostics.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Hosting.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Configuration.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Console.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Debug.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.EventLog.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.EventSource.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Options.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\MySqlConnector.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Pomelo.EntityFrameworkCore.MySql.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\System.Diagnostics.EventLog.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\FUMiniHotelSystem.Application.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\FUMiniHotelSystem.Domain.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\FUMiniHotelSystem.Infrastructure.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\FUMiniHotelSystem.Application.pdb
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\FUMiniHotelSystem.Infrastructure.pdb
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\FUMiniHotelSystem.Domain.pdb
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF.csproj.AssemblyReference.cache
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\MainWindow.g.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\App.g.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF_MarkupCompile.cache
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF_MarkupCompile.lref
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\MainWindow.baml
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF.g.resources
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF.AssemblyInfoInputs.cache
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF.AssemblyInfo.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF.csproj.CoreCompileInputs.cache
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\DoDinhVa.ED02EC5F.Up2Date
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\refint\AnhTuanWPF.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF.pdb
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF.genruntimeconfig.cache
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\ref\AnhTuanWPF.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Humanizer.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Build.Locator.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\Mono.TextTemplating.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\System.Composition.AttributedModel.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\System.Composition.Convention.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\System.Composition.Hosting.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\System.Composition.Runtime.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\System.Composition.TypedParts.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\System.Text.Json.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\AdminWindow.baml
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\CustomerWindow.baml
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\AdminWindow.g.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\CustomerWindow.g.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\LoginWindow.g.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\LoginWindow.baml
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\CustomersView.baml
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\CustomersView.g.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\CustomerDialog.baml
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\CustomerDialog.g.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\BookingDialog.baml
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\BookingsView.baml
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\CustomerHistoryView.baml
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\CustomerProfileView.baml
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\ReportView.baml
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\RoomDialog.baml
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\RoomPickerDialog.baml
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\RoomsView.baml
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\RoomTypeDialog.baml
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\RoomTypesView.baml
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\BookingDialog.g.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\BookingsView.g.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\CustomerHistoryView.g.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\CustomerProfileView.g.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\ReportView.g.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\RoomDialog.g.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\RoomPickerDialog.g.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\RoomsView.g.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\RoomTypeDialog.g.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\AnhTuanWPF\obj\Debug\net9.0-windows\Views\RoomTypesView.g.cs
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\appsettings.json
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\AnhTuanWPF.exe
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\AnhTuanWPF.deps.json
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\AnhTuanWPF.runtimeconfig.json
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\AnhTuanWPF.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\AnhTuanWPF.pdb
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\CommunityToolkit.Mvvm.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Humanizer.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Build.Locator.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Memory.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Binder.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.CommandLine.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Json.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyModel.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Diagnostics.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Diagnostics.Abstractions.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Hosting.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Hosting.Abstractions.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Configuration.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Console.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Debug.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.EventLog.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.EventSource.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Options.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Microsoft.Extensions.Primitives.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Mono.TextTemplating.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\MySqlConnector.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\Pomelo.EntityFrameworkCore.MySql.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\System.Composition.AttributedModel.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\System.Composition.Convention.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\System.Composition.Hosting.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\System.Composition.Runtime.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\System.Composition.TypedParts.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\FUMiniHotelSystem.Application.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\FUMiniHotelSystem.Domain.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\FUMiniHotelSystem.Infrastructure.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\FUMiniHotelSystem.Application.pdb
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\FUMiniHotelSystem.Infrastructure.pdb
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\bin\Debug\net9.0-windows\FUMiniHotelSystem.Domain.pdb
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF.csproj.AssemblyReference.cache
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\AdminWindow.baml
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\BookingDialog.baml
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\BookingsView.baml
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\CustomerDialog.baml
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\CustomerHistoryView.baml
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\CustomerProfileView.baml
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\CustomersView.baml
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\CustomerWindow.baml
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\ReportView.baml
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\RoomDialog.baml
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\RoomPickerDialog.baml
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\RoomsView.baml
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\RoomTypeDialog.baml
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\RoomTypesView.baml
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\MainWindow.g.cs
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\AdminWindow.g.cs
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\BookingDialog.g.cs
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\BookingsView.g.cs
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\CustomerDialog.g.cs
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\CustomerHistoryView.g.cs
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\CustomerProfileView.g.cs
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\CustomersView.g.cs
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\CustomerWindow.g.cs
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\LoginWindow.g.cs
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\ReportView.g.cs
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\RoomDialog.g.cs
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\RoomPickerDialog.g.cs
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\RoomsView.g.cs
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\RoomTypeDialog.g.cs
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\RoomTypesView.g.cs
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\App.g.cs
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF_MarkupCompile.cache
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF_MarkupCompile.lref
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\MainWindow.baml
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\Views\LoginWindow.baml
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF.g.resources
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF.GeneratedMSBuildEditorConfig.editorconfig
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF.AssemblyInfoInputs.cache
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF.AssemblyInfo.cs
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF.csproj.CoreCompileInputs.cache
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF.csproj.Up2Date
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\refint\AnhTuanWPF.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF.pdb
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\AnhTuanWPF.genruntimeconfig.cache
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\AnhTuanWPF\obj\Debug\net9.0-windows\ref\AnhTuanWPF.dll

@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "FUMiniHotelSystem.Application/1.0.0": {
+        "dependencies": {
+          "FUMiniHotelSystem.Domain": "1.0.0"
+        },
+        "runtime": {
+          "FUMiniHotelSystem.Application.dll": {}
+        }
+      },
+      "FUMiniHotelSystem.Domain/1.0.0": {
+        "runtime": {
+          "FUMiniHotelSystem.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FUMiniHotelSystem.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FUMiniHotelSystem.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

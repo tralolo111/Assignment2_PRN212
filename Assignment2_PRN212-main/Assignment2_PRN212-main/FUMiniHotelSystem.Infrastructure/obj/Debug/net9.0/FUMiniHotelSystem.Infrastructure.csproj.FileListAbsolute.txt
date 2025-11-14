@@ -1,0 +1,38 @@
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\FUMiniHotelSystem.Infrastructure.csproj.AssemblyReference.cache
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\FUMiniHotelSystem.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\FUMiniHotelSystem.Infrastructure.AssemblyInfoInputs.cache
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\FUMiniHotelSystem.Infrastructure.AssemblyInfo.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\FUMiniHotelSystem.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\FUMiniHotelSystem.Infrastructure\bin\Debug\net9.0\FUMiniHotelSystem.Infrastructure.deps.json
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\FUMiniHotelSystem.Infrastructure\bin\Debug\net9.0\FUMiniHotelSystem.Infrastructure.runtimeconfig.json
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\FUMiniHotelSystem.Infrastructure\bin\Debug\net9.0\FUMiniHotelSystem.Infrastructure.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\FUMiniHotelSystem.Infrastructure\bin\Debug\net9.0\FUMiniHotelSystem.Infrastructure.pdb
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\FUMiniHotelSystem.Infrastructure\bin\Debug\net9.0\FUMiniHotelSystem.Application.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\FUMiniHotelSystem.Infrastructure\bin\Debug\net9.0\FUMiniHotelSystem.Domain.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\FUMiniHotelSystem.Infrastructure\bin\Debug\net9.0\FUMiniHotelSystem.Domain.pdb
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\FUMiniHotelSystem.Infrastructure\bin\Debug\net9.0\FUMiniHotelSystem.Application.pdb
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\FUMiniHo.C2388E50.Up2Date
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\FUMiniHotelSystem.Infrastructure.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\refint\FUMiniHotelSystem.Infrastructure.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\FUMiniHotelSystem.Infrastructure.pdb
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\FUMiniHotelSystem.Infrastructure.genruntimeconfig.cache
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\ref\FUMiniHotelSystem.Infrastructure.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\FUMiniHotelSystem.Infrastructure\bin\Debug\net9.0\FUMiniHotelSystem.Infrastructure.deps.json
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\FUMiniHotelSystem.Infrastructure\bin\Debug\net9.0\FUMiniHotelSystem.Infrastructure.runtimeconfig.json
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\FUMiniHotelSystem.Infrastructure\bin\Debug\net9.0\FUMiniHotelSystem.Infrastructure.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\FUMiniHotelSystem.Infrastructure\bin\Debug\net9.0\FUMiniHotelSystem.Infrastructure.pdb
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\FUMiniHotelSystem.Infrastructure\bin\Debug\net9.0\FUMiniHotelSystem.Application.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\FUMiniHotelSystem.Infrastructure\bin\Debug\net9.0\FUMiniHotelSystem.Domain.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\FUMiniHotelSystem.Infrastructure\bin\Debug\net9.0\FUMiniHotelSystem.Domain.pdb
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\FUMiniHotelSystem.Infrastructure\bin\Debug\net9.0\FUMiniHotelSystem.Application.pdb
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\FUMiniHotelSystem.Infrastructure.csproj.AssemblyReference.cache
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\FUMiniHotelSystem.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\FUMiniHotelSystem.Infrastructure.AssemblyInfoInputs.cache
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\FUMiniHotelSystem.Infrastructure.AssemblyInfo.cs
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\FUMiniHotelSystem.Infrastructure.csproj.CoreCompileInputs.cache
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\FUMiniHo.C2388E50.Up2Date
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\FUMiniHotelSystem.Infrastructure.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\refint\FUMiniHotelSystem.Infrastructure.dll
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\FUMiniHotelSystem.Infrastructure.pdb
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\FUMiniHotelSystem.Infrastructure.genruntimeconfig.cache
+E:\Assignment2_PRN212-main+\Assignment2_PRN212-main\FUMiniHotelSystem.Infrastructure\obj\Debug\net9.0\ref\FUMiniHotelSystem.Infrastructure.dll

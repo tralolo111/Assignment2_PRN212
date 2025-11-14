@@ -1,0 +1,41 @@
+<Window x:Class="AnhTuanWPF.Views.CustomerDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Khách hàng" Height="360" Width="420" WindowStartupLocation="CenterOwner">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Vertical">
+            <TextBlock Text="Họ tên"/>
+            <TextBox Text="{Binding CustomerFullName, UpdateSourceTrigger=PropertyChanged}" Width="260"/>
+
+            <TextBlock Text="Email" Margin="0,10,0,0"/>
+            <TextBox Text="{Binding EmailAddress, UpdateSourceTrigger=PropertyChanged}" Width="260"/>
+
+            <TextBlock Text="Điện thoại" Margin="0,10,0,0"/>
+            <TextBox Text="{Binding Telephone, UpdateSourceTrigger=PropertyChanged}" Width="260"/>
+
+            <TextBlock Text="Ngày sinh (yyyy-MM-dd)" Margin="0,10,0,0"/>
+            <TextBox Text="{Binding CustomerBirthday}" Width="160"/>
+
+            <TextBlock Text="Trạng thái (1=Active,0=Inactive)" Margin="0,10,0,0"/>
+            <TextBox Text="{Binding CustomerStatus}" Width="80"/>
+
+            <TextBlock Text="Mật khẩu" Margin="0,10,0,0"/>
+            <PasswordBox x:Name="Pwd" Width="200"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="6" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,16,0,0">
+            <Button Content="Lưu" Width="80" Margin="0,0,8,0" Click="OnSave"/>
+            <Button Content="Hủy" Width="80" Click="OnCancel"/>
+        </StackPanel>
+    </Grid>
+</Window>

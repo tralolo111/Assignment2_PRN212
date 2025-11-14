@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "FUMiniHotelSystem.Domain/1.0.0": {
+        "runtime": {
+          "FUMiniHotelSystem.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FUMiniHotelSystem.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

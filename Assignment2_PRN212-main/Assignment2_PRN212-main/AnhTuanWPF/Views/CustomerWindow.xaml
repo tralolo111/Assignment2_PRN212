@@ -1,0 +1,21 @@
+<Window x:Class="AnhTuanWPF.Views.CustomerWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Customer - FUMiniHotelSystem" Height="560" Width="880" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="220"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Border Background="#f0f0f0" Grid.Column="0">
+            <StackPanel Margin="12">
+                <TextBlock Text="FUMiniHotelSystem" FontWeight="Bold" FontSize="16" Margin="0,0,0,16"/>
+                <Button Content="Hồ sơ" Height="36" Margin="0,0,0,8" Click="OnProfile"/>
+                <Button Content="Lịch sử đặt phòng" Height="36" Click="OnHistory"/>
+            </StackPanel>
+        </Border>
+
+        <ContentControl x:Name="ContentHost" Grid.Column="1"/>
+    </Grid>
+</Window>
